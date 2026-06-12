@@ -1,2 +1,1 @@
-# First-Test
-First-Test
+Burada ilk testimi yapıyorum.
